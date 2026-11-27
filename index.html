@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neha Waychol | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+  <h2>Neha</h2>
+  <ul>
+    <li><a href="#" class="nav-tab active" data-tab="home">Home</a></li>
+    <li><a href="#" class="nav-tab" data-tab="skills">Skills</a></li>
+    <li><a href="#" class="nav-tab" data-tab="projects">Projects</a></li>
+    <li><a href="#" class="nav-tab" data-tab="experience">Experience</a></li>
+    <li><a href="#" class="nav-tab" data-tab="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div id="home" class="tab-content active">
+  <section class="hero">
+    <h1>Neha Umesh Waychol</h1>
+    <p>Full Stack Developer | Machine Learning | Game Development</p>
+    <a href="#" class="btn" data-tab="contact" onclick="switchTab('contact')">Contact Me</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="profile pic.jpeg" alt="Neha Waychol" class="profile-image">
+      <div class="about-text">
+        <p>Dynamic technology enthusiast with experience across full stack development,
+          machine learning, and game development. Strong problem-solving mindset and
+          adaptability with a focus on building engaging digital experiences.</p>
+        <p>Passionate about creating innovative solutions that bridge the gap between
+          technology and user needs. With a background in computer science and hands-on
+          experience in various domains, I strive to deliver high-quality software that
+          makes a difference.</p>
+        <p>When not coding, I enjoy exploring new technologies, contributing to open-source
+          projects, and participating in hackathons. My goal is to continuously learn and
+          grow in the ever-evolving field of technology.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="skills" class="tab-content">
+  <section>
+    <h2>Skills</h2>
+    <div class="tabs">
+      <button class="tab-button active" data-tab="programming">Programming Languages</button>
+      <button class="tab-button" data-tab="web">Web Development</button>
+      <button class="tab-button" data-tab="backend">Backend</button>
+      <button class="tab-button" data-tab="database">Databases</button>
+      <button class="tab-button" data-tab="tools">Tools & Frameworks</button>
+      <button class="tab-button" data-tab="other">Other</button>
+    </div>
+    <div id="programming" class="tab-content active">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <rect x="15" y="25" width="70" height="45" fill="none" stroke="#007bff" stroke-width="4" rx="5"/>
+            <rect x="25" y="35" width="50" height="25" fill="none" stroke="#007bff" stroke-width="3" rx="3"/>
+            <circle cx="50" cy="50" r="6" fill="#007bff"/>
+            <rect x="45" y="15" width="10" height="15" fill="#007bff" rx="2"/>
+          </svg>
+          C, C#, Java, Python - Proficient in object-oriented programming and algorithm implementation.
+        </div>
+      </div>
+    </div>
+    <div id="web" class="tab-content">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <circle cx="50" cy="50" r="35" fill="none" stroke="#6610f2" stroke-width="4"/>
+            <path d="M25 50 Q50 25 75 50 Q50 75 25 50" fill="none" stroke="#6610f2" stroke-width="3"/>
+            <circle cx="50" cy="50" r="5" fill="#6610f2"/>
+          </svg>
+          HTML5, CSS3, JavaScript, React - Building responsive and interactive web applications.
+        </div>
+      </div>
+    </div>
+    <div id="backend" class="tab-content">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <circle cx="50" cy="50" r="30" fill="none" stroke="#28a745" stroke-width="4"/>
+            <path d="M40 40 L60 40 L55 55 L45 55 Z" fill="none" stroke="#28a745" stroke-width="3"/>
+            <circle cx="50" cy="50" r="8" fill="none" stroke="#28a745" stroke-width="2"/>
+          </svg>
+          Node.js, Express.js - Server-side development and API creation.
+        </div>
+      </div>
+    </div>
+    <div id="database" class="tab-content">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <rect x="15" y="15" width="70" height="70" fill="none" stroke="#dc3545" stroke-width="4" rx="8"/>
+            <rect x="25" y="25" width="50" height="50" fill="none" stroke="#dc3545" stroke-width="3" rx="6"/>
+            <rect x="35" y="35" width="30" height="30" fill="none" stroke="#dc3545" stroke-width="2" rx="4"/>
+          </svg>
+          SQL, PostgreSQL, MongoDB - Database design, querying, and management.
+        </div>
+      </div>
+    </div>
+    <div id="tools" class="tab-content">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <path d="M25 75 L75 75 L55 25 Z" fill="none" stroke="#17a2b8" stroke-width="4"/>
+            <circle cx="50" cy="50" r="12" fill="none" stroke="#17a2b8" stroke-width="3"/>
+            <circle cx="50" cy="50" r="6" fill="#17a2b8"/>
+          </svg>
+          Django, Selenium, Neo4j - Web frameworks, testing, and graph databases.
+        </div>
+      </div>
+    </div>
+    <div id="other" class="tab-content">
+      <div class="grid">
+        <div>
+          <svg width="40" height="40" viewBox="0 0 100 100" class="skill-icon">
+            <rect x="15" y="35" width="70" height="35" fill="none" stroke="#6f42c1" stroke-width="4" rx="5"/>
+            <circle cx="35" cy="55" r="8" fill="none" stroke="#6f42c1" stroke-width="3"/>
+            <circle cx="65" cy="55" r="8" fill="none" stroke="#6f42c1" stroke-width="3"/>
+            <rect x="45" y="15" width="10" height="25" fill="#6f42c1" rx="2"/>
+          </svg>
+          Unity, Power BI, Blockchain - Game development, data visualization, and decentralized technologies.
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="projects" class="tab-content">
+  <section>
+    <h2>Projects</h2>
+
+    <div class="card">
+      <img src="./Screenshot (432).png" alt="Ludo Game" class="project-image">
+      <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <rect x="15" y="15" width="70" height="70" fill="none" stroke="#007bff" stroke-width="4" rx="8"/>
+          <circle cx="35" cy="35" r="8" fill="#007bff"/>
+          <circle cx="65" cy="35" r="8" fill="#007bff"/>
+          <circle cx="35" cy="65" r="8" fill="#007bff"/>
+          <circle cx="65" cy="65" r="8" fill="#007bff"/>
+        </svg>
+      </div>
+      <h3>Ludo Web Game</h3>
+      <p>Multiplayer web-based Ludo game using JavaScript for logic and CSS Grid for layout. Features include player turns, dice rolling, and win conditions.</p>
+      <span>HTML | CSS | JavaScript</span>
+    </div>
+
+    <div class="card">
+      <img src="./charizard.png" alt="Flappy Charizard" class="project-image">
+      <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <path d="M15 50 Q25 35 35 50 Q45 65 55 50 Q65 35 75 50 Q85 65 95 50" stroke="#6610f2" fill="none" stroke-width="4"/>
+          <circle cx="25" cy="47" r="4" fill="#6610f2"/>
+          <circle cx="85" cy="47" r="4" fill="#6610f2"/>
+          <path d="M55 50 Q52 42 55 35 Q58 42 55 50" stroke="#6610f2" fill="none" stroke-width="2"/>
+        </svg>
+      </div>
+      <h3>Flappy Charizard</h3>
+      <p>Browser-based game inspired by Flappy Bird, featuring Charizard as the main character. Includes optimized animations, physics engine, and scoring system.</p>
+      <span>JavaScript</span>
+    </div>
+
+    <div class="card">
+      <img src="./pacman.png" alt="Pac-Man Clone" class="project-image">
+      <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="35" fill="#ffc107"/>
+          <path d="M50 50 L85 35 A35 35 0 0 1 85 65 Z" fill="#fff"/>
+          <circle cx="65" cy="35" r="3" fill="#000"/>
+        </svg>
+      </div>
+      <h3>Pac-Man Clone</h3>
+      <p>Classic arcade clone with AI-based ghost movement, canvas rendering, and power pellets. Includes maze generation and high score tracking.</p>
+      <span>HTML5 Canvas | JavaScript</span>
+    </div>
+
+    <div class="card">
+            <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <rect x="15" y="35" width="70" height="45" fill="none" stroke="#28a745" stroke-width="4" rx="5"/>
+          <circle cx="35" cy="65" r="8" fill="#28a745"/>
+          <circle cx="65" cy="65" r="8" fill="#28a745"/>
+          <rect x="45" y="15" width="10" height="25" fill="#28a745" rx="2"/>
+        </svg>
+      </div>
+      <h3>Dates Shop Website</h3>
+      <p>College project website for an online dates shop with product catalog, shopping cart, and checkout functionality. Built with responsive design.</p>
+      <span>HTML | CSS | JavaScript</span>
+    </div>
+
+    <div class="card">
+            <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="35" fill="none" stroke="#dc3545" stroke-width="4"/>
+          <path d="M30 50 Q50 30 70 50 Q50 70 30 50" fill="none" stroke="#dc3545" stroke-width="3"/>
+          <circle cx="50" cy="50" r="8" fill="none" stroke="#dc3545" stroke-width="2"/>
+          <circle cx="50" cy="50" r="3" fill="#dc3545"/>
+        </svg>
+      </div>
+      <h3>ML Image Classifier</h3>
+      <p>Machine learning project for image classification using TensorFlow and Python. Trained on custom datasets with high accuracy.</p>
+      <span>Python | TensorFlow | Scikit-learn</span>
+    </div>
+
+    <div class="card">
+      <img src="./Untitled design.png" alt="Pac-Man Clone" class="project-image">
+            <div class="project-icon">
+        <svg width="50" height="50" viewBox="0 0 100 100">
+          <rect x="15" y="25" width="70" height="50" fill="none" stroke="#17a2b8" stroke-width="4" rx="5"/>
+          <circle cx="35" cy="45" r="8" fill="none" stroke="#17a2b8" stroke-width="3"/>
+          <circle cx="65" cy="45" r="8" fill="none" stroke="#17a2b8" stroke-width="3"/>
+          <rect x="25" y="65" width="50" height="8" fill="none" stroke="#17a2b8" stroke-width="2"/>
+        </svg>
+      </div>
+      <h3>Unity Ludo Game</h3>
+      <p>Board game developed in Unity with multiplayer support and custom UI elements.</p>
+      <span>Unity | C#</span>
+    </div>
+  </section>
+</div>
+
+<div id="experience" class="tab-content">
+  <section>
+    <h2>Experience</h2>
+
+    <div class="timeline">
+      <h4>Full Stack Web Development Intern – SPARKIIT</h4>
+      <p>Oct 2025 – Present | Pune</p>
+      <ul>
+        <li>Developed web applications using React and Node.js</li>
+        <li>Handled SQL and MongoDB databases</li>
+        <li>Debugged and optimized existing code</li>
+        <li>Collaborated with team on agile development processes</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div id="contact" class="tab-content">
+  <section>
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="userName" placeholder="Your Name" required />
+      <input type="email" id="userEmail" placeholder="Your Email" required />
+      <textarea id="userMessage" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2026 Neha Waychol. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/nehawaychol/" class="social-link">LinkedIn</a>
+      <a href="https://github.com/nehawaychol" class="social-link">GitHub</a>
+      <a href="https://x.com/" class="social-link">Twitter</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
